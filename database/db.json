@@ -1,0 +1,18 @@
+{
+  "clients": [
+    {
+      "id": "7527",
+      "firstName": "Rümeysa",
+      "lastName": "Karagöz",
+      "birthdate": "1998-12-12",
+      "isActive": "false"
+    },
+    {
+      "id": "82e4",
+      "firstName": "Rümeysa2",
+      "lastName": "Karagöz2",
+      "birthdate": "2000-04-03",
+      "isActive": "true"
+    }
+  ]
+}
